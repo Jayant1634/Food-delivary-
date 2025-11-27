@@ -1,0 +1,364 @@
+/* Main Container */
+.mobile-app-page {
+    margin-top: 60px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Hero Section */
+.app-hero {
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, #fff6f3 0%, #fff1ed 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.app-hero::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(255, 107, 53, 0.05));
+    top: -100px;
+    right: -100px;
+    z-index: 0;
+}
+
+.app-hero::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 107, 53, 0.1), rgba(255, 107, 53, 0.05));
+    bottom: -50px;
+    left: -50px;
+    z-index: 0;
+}
+
+.app-hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.app-hero-text {
+    flex: 1;
+    padding-right: 3rem;
+}
+
+.app-hero-text h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #333;
+    line-height: 1.2;
+}
+
+.app-hero-text p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.app-store-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.app-store-button img {
+    height: 42px;
+    transition: all 0.3s ease;
+}
+
+.app-store-button:hover img {
+    transform: translateY(-3px);
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.app-hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.phone-mockup {
+    position: relative;
+    max-width: 300px;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.15));
+    animation: float 5s ease-in-out infinite;
+}
+
+.phone-mockup img {
+    width: 100%;
+    height: auto;
+    border-radius: 24px;
+    display: block;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Features Section */
+.app-features {
+    padding: 5rem 2rem;
+    background: #fff;
+}
+
+.features-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.features-header h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.features-header p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: rgba(255, 107, 53, 0.3);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 107, 53, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    color: #FF6B35;
+    font-size: 1.5rem;
+}
+
+.feature-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Download Section */
+.app-download {
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #f1f1f1 100%);
+}
+
+.download-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.download-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.download-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.download-text {
+    flex: 1;
+}
+
+.download-text h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.download-text p {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.promo-code {
+    background: #FF6B35;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    margin: 0 4px;
+}
+
+.download-steps {
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.step-number {
+    width: 30px;
+    height: 30px;
+    background: #FF6B35;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.step p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.qr-code {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-top: 2rem;
+}
+
+.qr-image img {
+    width: 120px;
+    height: 120px;
+}
+
+.qr-text {
+    flex: 1;
+}
+
+.qr-text p {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .app-hero-content, .download-content {
+        flex-direction: column;
+    }
+    
+    .app-hero-text, .download-text {
+        padding-right: 0;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .app-store-buttons {
+        justify-content: center;
+    }
+    
+    .download-steps {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .app-hero::before, .app-hero::after {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .app-hero {
+        padding: 4rem 1.5rem;
+    }
+    
+    .app-features, .app-download {
+        padding: 4rem 1.5rem;
+    }
+    
+    .app-hero-text h1 {
+        font-size: 2rem;
+    }
+    
+    .features-header h2, .download-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .qr-code {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .app-hero-text h1 {
+        font-size: 1.8rem;
+    }
+    
+    .app-hero-text p, .download-text p {
+        font-size: 1rem;
+    }
+    
+    .features-header h2, .download-text h2 {
+        font-size: 1.6rem;
+    }
+    
+    .download-steps {
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 250px;
+    }
+}
